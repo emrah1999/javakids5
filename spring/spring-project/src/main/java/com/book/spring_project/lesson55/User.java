@@ -1,8 +1,10 @@
 package com.book.spring_project.lesson55;
 
+import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
 @Component
+@Scope("singleton")
 public class User {
     public String name;
     public User() {
