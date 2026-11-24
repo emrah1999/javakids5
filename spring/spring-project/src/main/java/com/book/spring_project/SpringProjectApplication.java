@@ -28,6 +28,7 @@ public class SpringProjectApplication {
 		User user = contexts.getBean(User.class);
 		User user2=contexts.getBean("user",User.class);
 		Car car= contexts.getBean(Car.class);
+		Car car1= contexts.getBean(Car.class);
 		User user1 = contexts.getBean(User.class);
 		System.out.println(user==user1);
 		user.sayHello();
