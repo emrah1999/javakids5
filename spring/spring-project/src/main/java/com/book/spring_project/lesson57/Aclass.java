@@ -16,8 +16,8 @@ public class Aclass {
     @Value("${spring.data.name}")
     public String dataName;
 
-    @Value("${spring.data.language}")
-    public List<String> dataLanguage;
+//    @Value("${spring.data.languages}")
+//    public List<String> dataLanguage;
 //    @Autowired
 //    @Qualifier("element")
     public Element element;
