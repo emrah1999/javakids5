@@ -22,5 +22,6 @@ public class Main2 {
         Products products= context.getBean(Products.class);
         System.out.println("Product Name: " + products.getName());
         System.out.println(products.toString());
+        products.book2();
     }
 }

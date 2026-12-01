@@ -1,0 +1,10 @@
+2026-11-28 17:06:11 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 6560 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
+2026-11-28 17:06:11 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
+2026-11-28 17:06:13 [main] INFO  c.book.spring_project.lesson58.Main2 - Started Main2 in 4.121 seconds (process running for 5.735)
+2026-11-28 17:06:13 [main] INFO  c.book.spring_project.lesson58.Main2 - Spring Boot application has started successfully.
+2026-11-28 17:06:13 [main] ERROR c.book.spring_project.lesson58.Main2 - An error occurred while starting the application.
+2026-11-28 17:06:52 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 15284 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
+2026-11-28 17:06:52 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
+2026-11-28 17:06:53 [main] INFO  c.book.spring_project.lesson58.Main2 - Started Main2 in 2.54 seconds (process running for 3.743)
+2026-11-28 17:06:53 [main] INFO  c.book.spring_project.lesson58.Main2 - Spring Boot application has started successfully.
+2026-11-28 17:06:53 [main] ERROR c.book.spring_project.lesson58.Main2 - An error occurred while starting the application.

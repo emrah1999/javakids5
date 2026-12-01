@@ -1,10 +1,46 @@
-2026-11-28 17:06:11 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 6560 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
-2026-11-28 17:06:11 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
-2026-11-28 17:06:13 [main] INFO  c.book.spring_project.lesson58.Main2 - Started Main2 in 4.121 seconds (process running for 5.735)
-2026-11-28 17:06:13 [main] INFO  c.book.spring_project.lesson58.Main2 - Spring Boot application has started successfully.
-2026-11-28 17:06:13 [main] ERROR c.book.spring_project.lesson58.Main2 - An error occurred while starting the application.
-2026-11-28 17:06:52 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 15284 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
-2026-11-28 17:06:52 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
-2026-11-28 17:06:53 [main] INFO  c.book.spring_project.lesson58.Main2 - Started Main2 in 2.54 seconds (process running for 3.743)
-2026-11-28 17:06:53 [main] INFO  c.book.spring_project.lesson58.Main2 - Spring Boot application has started successfully.
-2026-11-28 17:06:53 [main] ERROR c.book.spring_project.lesson58.Main2 - An error occurred while starting the application.
+2026-12-01 20:18:38 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 28448 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
+2026-12-01 20:18:38 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
+2026-12-01 20:18:39 [main] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'products' defined in file [C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes\com\book\spring_project\lesson58\Products.class]: Failed to instantiate [com.book.spring_project.lesson58.Products]: No default constructor found
+2026-12-01 20:18:39 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-01 20:18:39 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'products' defined in file [C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes\com\book\spring_project\lesson58\Products.class]: Failed to instantiate [com.book.spring_project.lesson58.Products]: No default constructor found
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1344)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1231)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at com.book.spring_project.lesson58.Main2.main(Main2.java:15)
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.book.spring_project.lesson58.Products]: No default constructor found
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:102)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1338)
+	... 18 common frames omitted
+Caused by: java.lang.NoSuchMethodException: com.book.spring_project.lesson58.Products.<init>()
+	at java.base/java.lang.Class.getConstructor0(Class.java:3833)
+	at java.base/java.lang.Class.getDeclaredConstructor(Class.java:3004)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:98)
+	... 19 common frames omitted
+2026-12-01 20:19:09 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 26620 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
+2026-12-01 20:19:09 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
+2026-12-01 20:19:10 [main] INFO  c.book.spring_project.lesson58.Main2 - Started Main2 in 2.808 seconds (process running for 4.618)
+2026-12-01 20:19:10 [main] INFO  c.book.spring_project.lesson58.Main2 - Spring Boot application has started successfully.
+2026-12-01 20:19:10 [main] ERROR c.book.spring_project.lesson58.Main2 - An error occurred while starting the application.
+2026-12-01 20:19:11 [main] INFO  c.book.spring_project.lesson58.Main2 - Starting Main2 using Java 23.0.1 with PID 13648 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
+2026-12-01 20:19:11 [main] INFO  c.book.spring_project.lesson58.Main2 - No active profile set, falling back to 1 default profile: "default"
+2026-12-01 20:19:12 [main] INFO  c.book.spring_project.lesson58.Main2 - Started Main2 in 2.203 seconds (process running for 3.469)
+2026-12-01 20:19:12 [main] INFO  c.book.spring_project.lesson58.Main2 - Spring Boot application has started successfully.
+2026-12-01 20:19:12 [main] ERROR c.book.spring_project.lesson58.Main2 - An error occurred while starting the application.
