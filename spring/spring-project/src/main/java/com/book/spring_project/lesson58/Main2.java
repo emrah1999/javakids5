@@ -21,7 +21,7 @@ public class Main2 {
         log.error("An error occurred while starting the application.");
         Products products= context.getBean(Products.class);
         System.out.println("Product Name: " + products.getName());
-        System.out.println(products.toString());
-        products.book2();
+
+
     }
 }

@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Students</title>
+</head>
+<body>
+
+<h2>Students List</h2>
+<form action="/add"  method="post">
+<input name="name" placeholder="Ad"/>
+<input name="email"
+placeholder="Email"/>
+<button type="text">Əlavə et</button>
+</form>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Ad</th>
+        <th>Email</th>
+        <th>Əməliyyat</th>
+    </tr>
+
+    <tr th:each="s : ${students}">
+        <td th:text="${s.id}"></td>
+        <td th:text="${s.name}"></td>
+        <td th:text="${s.email}"></td>
+        <td >
+            <a th:href="@{/delete(id=${s.id})}">
+                Sil
+            </a>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
