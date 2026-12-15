@@ -1,0 +1,5 @@
+2026-11-28T16:42:01.073+04:00  INFO 6704 --- [spring-project] [main] com.book.spring_project.lesson58.Main2   : Starting Main2 using Java 23.0.1 with PID 6704 (C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project\target\classes started by Emrah in C:\Users\Emrah\Desktop\Java kids\javakids5\spring\spring-project)
+2026-11-28T16:42:01.092+04:00  INFO 6704 --- [spring-project] [main] com.book.spring_project.lesson58.Main2   : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T16:42:02.065+04:00  INFO 6704 --- [spring-project] [main] com.book.spring_project.lesson58.Main2   : Started Main2 in 2.18 seconds (process running for 3.356)
+2026-11-28T16:42:02.069+04:00  INFO 6704 --- [spring-project] [main] com.book.spring_project.lesson58.Main2   : Spring Boot application has started successfully.
+2026-11-28T16:42:02.070+04:00 ERROR 6704 --- [spring-project] [main] com.book.spring_project.lesson58.Main2   : An error occurred while starting the application.
