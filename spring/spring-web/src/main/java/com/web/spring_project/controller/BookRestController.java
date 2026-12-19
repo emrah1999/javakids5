@@ -5,14 +5,25 @@ import org.springframework.web.bind.annotation.*;
 
 
 @RestController
-@RequestMapping("/books")
+@RequestMapping("/api/books")
 public class BookRestController {
-    @PostMapping("/add")
+    @PostMapping
     public Book addBook(@RequestBody Book book){
         return book;
     }
-    @GetMapping("/")
-    public Book getBook(){
+    @GetMapping
+    public Book getBooks(){
+        return new Book();
+    }
+    @GetMapping("/one/{name}/name") //api/books/one/323/name
+    public Book getBook(@PathVariable Long name){
+        return new Book();
+    }
+    @GetMapping("/filter")//api/books/filter?name=kitab1
+    public Book filterBook(@RequestParam(required = false,defaultValue = "AS") String name,
+                           @RequestParam(required = false) String author, //nul
+                           @RequestParam(required = false) Double price,
+                           @RequestParam(required = false) Integer pageSize){
         return new Book();
     }
 }
